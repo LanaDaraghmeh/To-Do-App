@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>To Do App</title>
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="header">
+
+            <div>
+
+                <h1>
+                    <i class="fa-solid fa-heart"></i>
+                    My Todo List
+                </h1>
+
+                <p>
+                    Stay organized every day 🌸
+                </p>
+
+            </div>
+
+            <button
+                id="darkModeBtn">
+
+                <i class="fa-solid fa-moon"></i>
+
+            </button>
+
+        </div>
+
+        <div class="addTask">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Add new task...">
+
+            <button
+                id="addBtn">
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+        </div>
+
+
+        <div class="filters">
+
+            <button
+                class="filter active"
+                data-filter="all">
+
+                All
+
+            </button>
+
+            <button
+                class="filter"
+                data-filter="pending">
+
+                Pending
+
+            </button>
+
+            <button
+                class="filter"
+                data-filter="completed">
+
+                Completed
+
+            </button>
+
+        </div>
+
+
+        <div class="progressCard">
+
+            <div class="progressInfo">
+
+                <span>
+                    Progress
+                </span>
+
+                <span
+                    id="progressText">
+
+                    0%
+
+                </span>
+
+            </div>
+
+            <div class="progressBar">
+
+                <div
+                    id="progressFill">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="card">
+
+                <h3 id="totalTasks">
+                    0
+                </h3>
+
+                <p>Total Tasks</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3 id="completedTasks">
+                    0
+                </h3>
+
+                <p>Completed</p>
+
+            </div>
+
+            <div class="card">
+
+                <h3 id="pendingTasks">
+                    0
+                </h3>
+
+                <p>Pending</p>
+
+            </div>
+
+        </div>
+
+        <div
+            id="taskList"
+            class="taskList">
+
+        </div>
+
+    </div>
+
+    <template id="taskTemplate">
+
+        <div class="task">
+
+            <div class="left">
+
+                <input
+                    type="checkbox"
+                    class="completeCheck">
+
+                <div>
+
+                    <h3 class="taskTitle">
+
+                        Task
+
+                    </h3>
+
+                    <small class="taskDate">
+
+                        Date
+
+                    </small>
+
+                </div>
+
+            </div>
+
+            <div class="right">
+
+                <button
+                    class="editBtn">
+
+                    <i class="fa-solid fa-pen"></i>
+
+                </button>
+
+                <button
+                    class="deleteBtn">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </template>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
